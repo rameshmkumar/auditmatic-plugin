@@ -1,0 +1,7 @@
+{
+  "name": "auditmatic",
+  "owner": { "name": "Auditmatic", "url": "https://auditmatic.app" },
+  "plugins": [
+    { "name": "auditmatic", "source": "./plugins/auditmatic", "description": "SEO audits, keyword research, backlinks, rank tracking and AI visibility through the hosted Auditmatic MCP server, with 12 skills." }
+  ]
+}

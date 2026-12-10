@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "auditmatic": {
+      "type": "http",
+      "url": "https://auditmatic.app/mcp"
+    }
+  }
+}

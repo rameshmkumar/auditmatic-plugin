@@ -1,0 +1,25 @@
+{
+  "name": "auditmatic",
+  "displayName": "Auditmatic",
+  "version": "1.0.0",
+  "description": "Research keywords and competitors, audit sites, track rankings and AI visibility, and use connected Search Console data from your AI assistant.",
+  "author": {
+    "name": "Auditmatic",
+    "url": "https://auditmatic.app"
+  },
+  "homepage": "https://auditmatic.app",
+  "privacyPolicyUrl": "https://auditmatic.app/privacy",
+  "icon": "./assets/icon.png",
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "keyword-research",
+    "serp",
+    "site-audit",
+    "backlinks",
+    "search-console",
+    "rank-tracking",
+    "local-seo",
+    "ai-visibility"
+  ]
+}

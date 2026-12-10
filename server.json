@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.auditmatic/seo",
+  "title": "Auditmatic",
+  "description": "Hosted SEO MCP server: audits, keywords, backlinks, rank tracking, AI visibility, Search Console.",
+  "version": "1.0.0",
+  "websiteUrl": "https://auditmatic.app/features/agent-mcp",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://auditmatic.app/mcp"
+    }
+  ]
+}
