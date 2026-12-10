@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+<title>Auditmatic</title>
+
+<defs><linearGradient id="wedge" x1="212" y1="0" x2="468" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#0875f9"/><stop offset="1" stop-color="#7837ee"/></linearGradient></defs>
+<path class="body" fill="#ededed" d="M264 40 380 259 294 289 260 225 132 456H24Z"/>
+<path class="body" fill="#ededed" d="m332 385 36 71h112l-14-26Z"/>
+<path fill="url(#wedge)" d="m212 335 178-62 76 157Z"/>
+</svg>
