@@ -9,11 +9,11 @@
 
 # Auditmatic
 
-**SEO your AI agent can run.** A hosted SEO MCP server with 72 tools and 12 skills.
+**SEO your AI agent can run.** A hosted SEO MCP server with 70 tools and 13 skills.
 
 [![MCP Registry](https://img.shields.io/badge/MCP_Registry-app.auditmatic%2Fseo-5B4BE8?style=flat-square)](https://registry.modelcontextprotocol.io/v0/servers?search=app.auditmatic/seo)
-[![Tools](https://img.shields.io/badge/tools-72-0875F9?style=flat-square)](https://auditmatic.app/docs/mcp)
-[![Skills](https://img.shields.io/badge/skills-12-7837EE?style=flat-square)](plugins/auditmatic/skills)
+[![Tools](https://img.shields.io/badge/tools-70-0875F9?style=flat-square)](https://auditmatic.app/docs/mcp)
+[![Skills](https://img.shields.io/badge/skills-13-7837EE?style=flat-square)](plugins/auditmatic/skills)
 [![License](https://img.shields.io/badge/license-MIT-2EA44F?style=flat-square)](LICENSE)
 
 [**Website**](https://auditmatic.app) · [**Free site audit**](https://auditmatic.app) · [**Setup guide**](https://auditmatic.app/docs/agents) · [**Tool reference**](https://auditmatic.app/docs/mcp) · [**Pricing**](https://auditmatic.app/pricing)
@@ -40,7 +40,7 @@
 
 | | |
 |---|---|
-| 🔍 **Site audits** | Crawl a site, list what to fix first, get one fix prompt |
+| 🔍 **Site audits** | Crawl a site, list what to fix first, and fix it in your code |
 | 🔑 **Keyword research** | Volume, difficulty, intent and live results |
 | 🏁 **Competitors and backlinks** | See what they rank for and who links to them |
 | 📈 **Rank tracking** | Track keywords, including local map grids |
@@ -126,13 +126,14 @@ Add a custom connector with the server URL.
 
 ```
 Audit my website and tell me the three things to fix first.
+Fix the SEO issues on my website in this repo, then re-check the score.
 Research keywords for my website and shortlist the best opportunities.
 Which pages are close to ranking in Google Search Console?
 ```
 
 ## Skills
 
-[SEO audit](plugins/auditmatic/skills/auditmatic-seo-audit) · [Keyword research](plugins/auditmatic/skills/auditmatic-keyword-research) · [Keyword clustering](plugins/auditmatic/skills/auditmatic-keyword-clustering) · [Competitor analysis](plugins/auditmatic/skills/auditmatic-competitor-analysis) · [Competitive landscape](plugins/auditmatic/skills/auditmatic-competitive-landscape) · [Link prospecting](plugins/auditmatic/skills/auditmatic-link-prospecting) · [Local SEO](plugins/auditmatic/skills/auditmatic-local-seo) · [AI visibility audit](plugins/auditmatic/skills/auditmatic-ai-visibility-audit) · [AI prompt research](plugins/auditmatic/skills/auditmatic-ai-prompt-research) · [SEO report](plugins/auditmatic/skills/auditmatic-seo-report) · [SEO coach](plugins/auditmatic/skills/auditmatic-seo-coach) · [Project setup](plugins/auditmatic/skills/auditmatic-seo-project-setup)
+[Audit and fix](plugins/auditmatic/skills/auditmatic-audit-fix) · [SEO audit](plugins/auditmatic/skills/auditmatic-seo-audit) · [Keyword research](plugins/auditmatic/skills/auditmatic-keyword-research) · [Keyword clustering](plugins/auditmatic/skills/auditmatic-keyword-clustering) · [Competitor analysis](plugins/auditmatic/skills/auditmatic-competitor-analysis) · [Competitive landscape](plugins/auditmatic/skills/auditmatic-competitive-landscape) · [Link prospecting](plugins/auditmatic/skills/auditmatic-link-prospecting) · [Local SEO](plugins/auditmatic/skills/auditmatic-local-seo) · [AI visibility audit](plugins/auditmatic/skills/auditmatic-ai-visibility-audit) · [AI prompt research](plugins/auditmatic/skills/auditmatic-ai-prompt-research) · [SEO report](plugins/auditmatic/skills/auditmatic-seo-report) · [SEO coach](plugins/auditmatic/skills/auditmatic-seo-coach) · [Project setup](plugins/auditmatic/skills/auditmatic-seo-project-setup)
 
 ## Cost
 

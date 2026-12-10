@@ -10,7 +10,7 @@ SEO your assistant can run.
 - Track rankings and how AI answers mention your brand
 - Work with your Search Console data
 
-The plugin includes twelve skills and the hosted Auditmatic MCP server.
+The plugin includes thirteen skills and the hosted Auditmatic MCP server.
 
 ## Connect
 
