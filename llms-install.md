@@ -19,7 +19,13 @@ Open Cline's MCP settings file (`cline_mcp_settings.json`: MCP Servers, then Con
 
 ## 2. Sign in
 
-The server uses OAuth. When Cline asks you to authenticate, approve it in the browser with your Auditmatic account. A free account is at https://auditmatic.app. No API key is needed.
+Sign-in does not start on its own, and calling a tool does not start it. The user has to do this step:
+
+1. Open **MCP Servers** in Cline, then the **Installed** tab.
+2. Expand **auditmatic**. It says the server requires authentication.
+3. Click **Authenticate** and approve access in the browser with your Auditmatic account.
+
+The server uses OAuth, so no API key is needed. A free account is at https://auditmatic.app.
 
 ## 3. Check it works
 
